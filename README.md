@@ -1,49 +1,115 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=175&text=Javier%20Reynoso&fontSize=42&fontAlignY=36&animation=fadeIn&fontColor=ffffff&color=0:111827,35:F5821F,70:2563EB,100:111827" alt="Javier Reynoso" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&text=Javier%20Reynoso&fontSize=50&fontAlignY=36&desc=Founder%20%40%20Viral%20Studio%20%C2%B7%20Software%20Developer&descSize=18&descAlignY=58&animation=fadeIn&fontColor=ffffff&color=0:071329,45:104BFF,75:F5821F,100:071329" alt="Javier Reynoso" />
 
-# Javier Reynoso
-
-### Software Developer · Founder at Viral Studio
-
-**Building useful software for real workflows, browser tools, operational systems and product-driven experiences.**
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1000&color=F5821F&center=true&vCenter=true&width=900&lines=Founder+at+Viral+Studio;React+19+%2B+Vite+8+%2B+TypeScript;Supabase+%2B+PostgreSQL+%2B+local-first+apps;Browser+AI+%2F+ML+and+automation;Build+%E2%86%92+test+%E2%86%92+ship+%E2%86%92+improve" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=900&color=F5821F&center=true&vCenter=true&width=900&lines=Founder+of+Viral+Studio;I+run+Claude%2C+Codex+and+Gemini+as+one+dev+team;Internal+tools+that+kill+spreadsheet+hell;Python+%C2%B7+TypeScript+%C2%B7+Go+%C2%B7+Linux;Build+%E2%86%92+test+%E2%86%92+ship+%E2%86%92+repeat" alt="typing animation" />
 
 <br />
 
-<a href="https://github.com/reynosoch"><img src="https://img.shields.io/badge/GitHub-@reynosoch-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<a href="https://instagram.com/itsreynoso"><img src="https://img.shields.io/badge/Instagram-@itsreynoso-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://viralstudio.com"><img src="https://img.shields.io/badge/Viral%20Studio-Founder-2563EB?style=for-the-badge" alt="Viral Studio" /></a>
-<img src="https://komarev.com/ghpvc/?username=reynosoch&style=for-the-badge&color=F5821F&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://viralstudio.digital"><img src="https://img.shields.io/badge/Viral%20Studio-Founder-104BFF?style=for-the-badge&labelColor=071329" alt="Viral Studio" /></a>
+<a href="https://instagram.com/itsreynoso"><img src="https://img.shields.io/badge/Instagram-@itsreynoso-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=071329" alt="Instagram" /></a>
+<a href="https://reynosoch.github.io"><img src="https://img.shields.io/badge/Toolchain-reynosoch.github.io-F5821F?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=071329" alt="Toolchain" /></a>
+<img src="https://komarev.com/ghpvc/?username=reynosoch&style=for-the-badge&color=104BFF&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
+<br />
+
+```yaml
+whoami:
+  name:      Javier Reynoso
+  role:      Founder @ Viral Studio · Full-stack developer
+  based_in:  Chihuahua, MX
+  builds:    internal tools, products for small businesses, multi-agent dev tooling
+  daily:     Arch Linux + KDE, a terminal, and three AI agents arguing over who gets the task
+  motto:     "if I do it twice by hand, the third time it's a script"
+```
+
 ---
+
+## Flagship: `ia` — my multi-agent AI swarm
+
+> One terminal command turns Claude Code, Codex and Gemini (Antigravity) into a single dev team with a lead, builders and QA.
+
+I got tired of babysitting one AI at a time, so I built an orchestrator that plans the work, hands each piece to the best model for the job, and checks the result before anything ships.
+
+| Feature | What it does |
+|---|---|
+| **Orchestration** | An orchestrator splits the task into modules, picks a builder, tester or reviewer per module and runs independent plans in parallel, each on its own git worktree. |
+| **Quota-aware relay** | Reads live usage limits of every provider and account. At 95% the work moves to the next model, provider or account in priority order, without stopping the plan. |
+| **Multi-account** | Each saved account runs in an isolated session that shares my config, memory and MCP servers but keeps its own credentials. |
+| **Live map** | A real-time terminal map of the swarm: who is working, on what, with which model, how long it has been running and which deliveries were approved or sent back. |
+| **QA that bites** | Every delivery goes through tests, screenshot diffs of the terminal UI and a review verdict. "It compiles" is not done. |
+| **Desktop integration** | A KDE Plasma widget shows quota per provider and per account, adds accounts with one click and opens any account in its own terminal. |
+
+`Python` · `~14k lines` · `git worktrees` · `Plasma QML` · `bubblewrap` · `MCP` · private repo
+
+---
+
+## Things I've built
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="50%" valign="top">
 
-## About
-
-I build software where manual work, scattered data and messy workflows become the bottleneck.
-
-Most of what I work on sits somewhere between:
-
-- frontend engineering
-- product thinking
-- automation
-- data-heavy workflows
-- browser-first tools
-- internal systems that solve real operational problems
-
-I'm also the founder of **Viral Studio**, where I'm building around creative development, automation, digital products and strong visual direction.
+### Viral Studio
+Creative and product studio I founded. Brand, web and the products below.
+<br/>`React` · `TypeScript` · `GSAP` · `Cloudflare Workers`
 
 </td>
-<td width="42%" valign="top" align="center">
+<td width="50%" valign="top">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding animation" />
+### Viral Attendance
+Attendance control for 5 to 30 person businesses. *The employee clocks in, the owner understands what happened.* Kiosk mode with PIN.
+<br/>`Next.js` · `TypeScript` · `Tailwind`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Viral Pay
+Take payments with Apple Pay, Google Pay, card or payment link. Stripe processes, Supabase stores, and a demo mode runs with zero setup.
+<br/>`TypeScript` · `Stripe` · `Supabase`
+
+</td>
+<td valign="top">
+
+### Industrial finance toolkit
+Six internal apps for a manufacturing plant's finance team: fixed-asset tracking and audits, inventory reconciliation, weekly demand-delta monitoring, export fixing and an ops hub to launch them all.
+<br/>`React` · `Supabase Realtime` · `PostgreSQL` · `IndexedDB` · `XLSX`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Roomdrop
+Private rooms to share text and files. End-to-end encrypted in the browser (HKDF + AES-256-GCM), PIN access, static hosting.
+<br/>`JavaScript` · `Web Crypto` · `Supabase`
+
+</td>
+<td valign="top">
+
+### Rosa Dorada
+Storefront plus admin panel (catalog, sales, cash register) for a retail client, one Next.js app deployed on the edge.
+<br/>`Next.js 15` · `Cloudflare Workers` · `Supabase`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### ViralTrack
+Built in one day at the Super Intelligence Hackathon Chihuahua 2026: an agent that follows up with a small business's customers on Telegram and WhatsApp, in the owner's cloned voice, with hourly reports.
+<br/>`React` · `Supabase Edge Functions` · `Gemini` · `ElevenLabs`
+
+</td>
+<td valign="top">
+
+### Drop + LAB
+**Drop:** device-to-device transfer over WebRTC, no accounts, no server storage. **LAB:** a registry and launcher to explore and document open-source experiments.
+<br/>`WebRTC` · `GitHub Pages`
 
 </td>
 </tr>
@@ -51,184 +117,40 @@ I'm also the founder of **Viral Studio**, where I'm building around creative dev
 
 ---
 
-## Current Work
-
-Some of my current work lives in private repositories, so the descriptions here stay focused on engineering scope and public-safe details.
-
-### Industrial Data & Reconciliation Systems
-
-Internal applications that ingest spreadsheet-based datasets, normalize records, apply domain logic and turn differences into traceable, reviewable information.
-
-`React` · `Vite` · `TypeScript` · `Supabase` · `PostgreSQL` · `Dexie / IndexedDB` · `TanStack Virtual` · `PGlite` · `XLSX` · `PapaParse`
-
-### Asset Audit & Tracking
-
-Responsive web tooling for structured asset management, auditing, real-time updates, mobile workflows, imports/exports and traceability.
-
-`React` · `Vite` · `Tailwind CSS` · `Supabase Realtime` · `PostgreSQL` · `Motion` · `XLSX`
-
-### Spreadsheet Delta Monitoring
-
-A lightweight browser tool for comparing changing spreadsheet datasets and surfacing reviewable differences without turning the workflow into another giant spreadsheet.
-
-`React` · `Vite` · `Vitest` · `ESLint` · `read-excel-file`
-
-### Viral Studio
-
-Creative and product-oriented frontend work focused on branding, storytelling, motion and modern web experiences.
-
-`React` · `TypeScript` · `GSAP` · `Lenis` · `Motion`
-
----
-
-## Public Projects
-
-### [Reynoso Toolchain](https://reynosoch.github.io/)
-
-A growing collection of browser-first tools I use for development, study and everyday work.
-
-`Drop` · `Transcribe` · `Shot` · `Convert` · `Cutout` · `Audio Lab` · `Snippets`
-
-Built around things like local processing, Service Workers, PWA behavior, browser-side ML, image/audio workflows, IndexedDB, Playwright and custom build tooling.
-
-[Open Toolchain](https://reynosoch.github.io/) · [Source](https://github.com/reynosoch/reynosoch.github.io)
-
-### [Reynoso LAB](https://github.com/reynosoch/reynoso-lab)
-
-A small playground for testing tools, repositories and ideas before deciding what deserves to become part of my normal workflow.
-
----
-
-## Tech
+## Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,vite,ts,js,tailwind,nodejs,supabase,postgres,python,cs,dotnet,git,github,githubactions,vscode&perline=8" alt="Tech stack" />
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
-<img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 8" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-<img src="https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Playwright-Testing-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-<img src="https://img.shields.io/badge/Vitest-Testing-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/ONNX%20Runtime%20Web-Browser%20AI-005CED?style=flat-square" alt="ONNX Runtime Web" />
-<img src="https://img.shields.io/badge/Fabric.js-Image%20Editing-F97316?style=flat-square" alt="Fabric.js" />
-<img src="https://img.shields.io/badge/GSAP-Motion-88CE02?style=flat-square" alt="GSAP" />
-
-</div>
-
-### Frontend
-`React 19` · `Vite 8` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `Motion` · `GSAP` · `Lenis`
-
-### Data & Backend
-`Supabase` · `PostgreSQL` · `Realtime` · `IndexedDB` · `Dexie` · `PGlite` · `XLSX` · `PapaParse`
-
-### Quality & Tooling
-`GitHub Actions` · `Playwright` · `Vitest` · `Node Test Runner` · `ESLint` · `Oxlint` · `esbuild`
-
-### Browser AI & Local Processing
-`ONNX Runtime Web` · `OCR workflows` · `Whisper workflows` · `Fabric.js` · `background removal` · `Service Workers` · `PWA`
-
----
-
-## Build Approach
-
-```text
-real problem
-    ↓
-raw data / workflow
-    ↓
-parsing + normalization
-    ↓
-domain logic
-    ↓
-validation
-    ↓
-ui + evidence + exports
-    ↓
-automation + iteration
-```
-
-```text
-Useful > flashy
-Simple > clever
-Systems > chaos
-Automation > repetitive work
-Shipping > waiting for perfect
-```
-
----
-
-## Current Runtime
-
-```ts
-const javier = {
-  role: "Software Developer",
-  founder: "Viral Studio",
-
-  frontend: ["React 19", "Vite 8", "TypeScript", "Tailwind CSS"],
-  data: ["Supabase", "PostgreSQL", "IndexedDB", "Dexie", "PGlite"],
-  tooling: ["GitHub Actions", "Playwright", "Vitest", "ESLint", "Oxlint", "esbuild"],
-  browserAI: ["ONNX Runtime Web", "local processing", "OCR", "speech workflows"],
-  languages: ["JavaScript", "TypeScript", "Python", "C#", "SQL"],
-
-  mission() {
-    return "turn real problems into useful software";
-  }
-};
-```
-
----
-
-## GitHub Runtime
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=reynosoch&show_icons=true&hide_border=true&theme=transparent&title_color=F5821F&icon_color=2563EB&text_color=8B949E&rank_icon=github" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reynosoch&layout=compact&hide_border=true&theme=transparent&title_color=2563EB&text_color=8B949E" alt="Top languages" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com?user=reynosoch&theme=transparent&hide_border=true&ring=F5821F&fire=2563EB&currStreakLabel=F5821F&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=reynosoch&bg_color=00000000&color=F5821F&line=2563EB&point=FFFFFF&area=true&hide_border=true" alt="Contribution graph" />
+<img src="https://skillicons.dev/icons?i=py,ts,js,go,cs,dotnet,react,nextjs,vite,tailwind,nodejs,supabase,postgres,cloudflare,vercel,githubactions,linux,arch,bash,git&perline=10" alt="Tech stack" />
 
 </div>
 
 ---
 
-## Status
+## Activity
 
-```text
-React ........................................ ONLINE
-TypeScript ................................... ONLINE
-Supabase / PostgreSQL ........................ ONLINE
-Browser AI ................................... EXPANDING
-Toolchain .................................... ACTIVE
-Viral Studio ................................. BUILDING
-Coffee ....................................... REQUIRED
-```
+<div align="center">
+
+<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contribution history" />
+
+<img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+<img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages" />
+
+<img height="170" src="https://streak-stats.demolab.com?user=reynosoch&hide_border=true&background=0D1117&ring=104BFF&fire=F5821F&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F5821F&sideLabels=E6EDF3&dates=8B949E" alt="GitHub streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reynosoch/reynosoch/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/reynosoch/reynosoch/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+</picture>
+
+</div>
 
 ---
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="55%" alt="developer animation" />
+**Have an idea that is stuck in a spreadsheet?** Let's turn it into software. [Viral Studio](https://viralstudio.digital)
 
-<br /><br />
-
-[![Toolchain](https://img.shields.io/badge/TOOLCHAIN-reynosoch.github.io-F5821F?style=for-the-badge&logo=githubpages&logoColor=white)](https://reynosoch.github.io/)
-[![GitHub](https://img.shields.io/badge/GITHUB-@reynosoch-181717?style=for-the-badge&logo=github)](https://github.com/reynosoch)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-@itsreynoso-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/itsreynoso)
-
-<br /><br />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:111827,35:F5821F,70:2563EB,100:111827" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:071329,45:104BFF,75:F5821F,100:071329" alt="footer" />
 
 </div>
