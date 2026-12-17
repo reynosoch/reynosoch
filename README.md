@@ -1,15 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&text=Javier%20Reynoso&fontSize=50&fontAlignY=36&desc=Founder%20%40%20Viral%20Studio%20%C2%B7%20Software%20Developer&descSize=18&descAlignY=58&animation=fadeIn&fontColor=ffffff&color=0:071329,45:104BFF,75:F5821F,100:071329" alt="Javier Reynoso" />
+<img width="100%" src="./assets/hero.svg" alt="Javier Reynoso · Founder @ Viral Studio · Full-stack developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=900&color=F5821F&center=true&vCenter=true&width=900&lines=Founder+of+Viral+Studio;I+run+Claude%2C+Codex+and+Gemini+as+one+dev+team;Internal+tools+that+kill+spreadsheet+hell;Python+%C2%B7+TypeScript+%C2%B7+Go+%C2%B7+Linux;Build+%E2%86%92+test+%E2%86%92+ship+%E2%86%92+repeat" alt="typing animation" />
+<br /><br />
 
-<br />
-
-<a href="https://viralstudio.digital"><img src="https://img.shields.io/badge/Viral%20Studio-Founder-104BFF?style=for-the-badge&labelColor=071329" alt="Viral Studio" /></a>
-<a href="https://instagram.com/itsreynoso"><img src="https://img.shields.io/badge/Instagram-@itsreynoso-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=071329" alt="Instagram" /></a>
-<a href="https://reynosoch.github.io"><img src="https://img.shields.io/badge/Toolchain-reynosoch.github.io-F5821F?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=071329" alt="Toolchain" /></a>
-<img src="https://komarev.com/ghpvc/?username=reynosoch&style=for-the-badge&color=104BFF&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://viralstudio.digital"><img src="https://img.shields.io/badge/Viral%20Studio-Founder-104BFF?style=for-the-badge&labelColor=071329" alt="Viral Studio" /></a> <a href="https://instagram.com/itsreynoso"><img src="https://img.shields.io/badge/Instagram-@itsreynoso-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=071329" alt="Instagram" /></a> <a href="https://reynosoch.github.io"><img src="https://img.shields.io/badge/Toolchain-reynosoch.github.io-F5821F?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=071329" alt="Toolchain" /></a> <img src="https://komarev.com/ghpvc/?username=reynosoch&style=for-the-badge&color=104BFF&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -20,112 +15,40 @@ whoami:
   name:      Javier Reynoso
   role:      Founder @ Viral Studio · Full-stack developer
   based_in:  Chihuahua, MX
-  builds:    internal tools, products for small businesses, multi-agent dev tooling
-  daily:     Arch Linux + KDE, a terminal, and three AI agents arguing over who gets the task
+  builds:    plant-floor tools, products for small businesses, realtime dashboards
+  daily:     Arch Linux + KDE, a terminal and a coffee that went cold an hour ago
   motto:     "if I do it twice by hand, the third time it's a script"
 ```
 
----
-
-## Flagship: `ia` — my multi-agent AI swarm
-
-> One terminal command turns Claude Code, Codex and Gemini (Antigravity) into a single dev team with a lead, builders and QA.
-
-I got tired of babysitting one AI at a time, so I built an orchestrator that plans the work, hands each piece to the best model for the job, and checks the result before anything ships.
-
-| Feature | What it does |
-|---|---|
-| **Orchestration** | An orchestrator splits the task into modules, picks a builder, tester or reviewer per module and runs independent plans in parallel, each on its own git worktree. |
-| **Quota-aware relay** | Reads live usage limits of every provider and account. At 95% the work moves to the next model, provider or account in priority order, without stopping the plan. |
-| **Multi-account** | Each saved account runs in an isolated session that shares my config, memory and MCP servers but keeps its own credentials. |
-| **Live map** | A real-time terminal map of the swarm: who is working, on what, with which model, how long it has been running and which deliveries were approved or sent back. |
-| **QA that bites** | Every delivery goes through tests, screenshot diffs of the terminal UI and a review verdict. "It compiles" is not done. |
-| **Desktop integration** | A KDE Plasma widget shows quota per provider and per account, adds accounts with one click and opens any account in its own terminal. |
-
-`Python` · `~14k lines` · `git worktrees` · `Plasma QML` · `bubblewrap` · `MCP` · private repo
-
----
-
 ## Things I've built
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://viralstudio.digital"><img src="./assets/cards/viral-studio.svg" width="49%" alt="Viral Studio" /></a>
+  <img src="./assets/cards/viral-attendance.svg" width="49%" alt="Viral Attendance" />
+  <img src="./assets/cards/shortage-board.svg" width="49%" alt="Shortage and Runout Board" />
+  <img src="./assets/cards/finance-toolkit.svg" width="49%" alt="Plant Finance Toolkit" />
+  <img src="./assets/cards/viral-pay.svg" width="49%" alt="Viral Pay" />
+  <img src="./assets/cards/rosa-dorada.svg" width="49%" alt="Rosa Dorada" />
+  <img src="./assets/cards/roomdrop.svg" width="49%" alt="Roomdrop" />
+  <a href="https://reynosoch.github.io"><img src="./assets/cards/drop-lab.svg" width="49%" alt="Drop and LAB" /></a>
+</p>
 
-### Viral Studio
-Creative and product studio I founded. Brand, web and the products below.
-<br/>`React` · `TypeScript` · `GSAP` · `Cloudflare Workers`
+## How I work
 
-</td>
-<td width="50%" valign="top">
-
-### Viral Attendance
-Attendance control for 5 to 30 person businesses. *The employee clocks in, the owner understands what happened.* Kiosk mode with PIN.
-<br/>`Next.js` · `TypeScript` · `Tailwind`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### Viral Pay
-Take payments with Apple Pay, Google Pay, card or payment link. Stripe processes, Supabase stores, and a demo mode runs with zero setup.
-<br/>`TypeScript` · `Stripe` · `Supabase`
-
-</td>
-<td valign="top">
-
-### Industrial finance toolkit
-Six internal apps for a manufacturing plant's finance team: fixed-asset tracking and audits, inventory reconciliation, weekly demand-delta monitoring, export fixing and an ops hub to launch them all.
-<br/>`React` · `Supabase Realtime` · `PostgreSQL` · `IndexedDB` · `XLSX`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### Roomdrop
-Private rooms to share text and files. End-to-end encrypted in the browser (HKDF + AES-256-GCM), PIN access, static hosting.
-<br/>`JavaScript` · `Web Crypto` · `Supabase`
-
-</td>
-<td valign="top">
-
-### Rosa Dorada
-Storefront plus admin panel (catalog, sales, cash register) for a retail client, one Next.js app deployed on the edge.
-<br/>`Next.js 15` · `Cloudflare Workers` · `Supabase`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### ViralTrack
-Built in one day at the Super Intelligence Hackathon Chihuahua 2026: an agent that follows up with a small business's customers on Telegram and WhatsApp, in the owner's cloned voice, with hourly reports.
-<br/>`React` · `Supabase Edge Functions` · `Gemini` · `ElevenLabs`
-
-</td>
-<td valign="top">
-
-### Drop + LAB
-**Drop:** device-to-device transfer over WebRTC, no accounts, no server storage. **LAB:** a registry and launcher to explore and document open-source experiments.
-<br/>`WebRTC` · `GitHub Pages`
-
-</td>
-</tr>
-</table>
-
----
+| Principle | In practice |
+|---|---|
+| **Start from the spreadsheet** | Most tools I build replace an Excel someone fights with every morning. I sit with them, watch the real file, then build. |
+| **Real data, fake fixtures** | Tests run against made-up data that behaves like the real thing; nothing private ever lands in git. |
+| **Ship small, ship visible** | One-click manual deploys, an audit log for every change and a green check when something saves in real time. |
+| **Looks matter** | Day and night themes, motion that respects reduced-motion, and three languages when the team needs them. |
 
 ## Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,go,cs,dotnet,react,nextjs,vite,tailwind,nodejs,supabase,postgres,cloudflare,vercel,githubactions,linux,arch,bash,git&perline=10" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,cs,dotnet,react,nextjs,vite,nodejs,supabase,postgres,cloudflare,vercel,githubactions,linux,arch,bash,git&perline=10" alt="Tech stack" />
 
 </div>
-
----
 
 ## Activity
 
@@ -145,12 +68,12 @@ Built in one day at the Super Intelligence Hackathon Chihuahua 2026: an agent th
 
 </div>
 
----
+<br />
 
 <div align="center">
 
-**Have an idea that is stuck in a spreadsheet?** Let's turn it into software. [Viral Studio](https://viralstudio.digital)
+**Got an idea stuck in a spreadsheet?** Let's turn it into software · [viralstudio.digital](https://viralstudio.digital)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:071329,45:104BFF,75:F5821F,100:071329" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:071329,45:104BFF,75:F5821F,100:071329" alt="" />
 
 </div>
